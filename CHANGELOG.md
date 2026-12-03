@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.0](https://github.com/schrrobe/shape-and-flow-landing-page/compare/shape-and-flow-landing-page-v1.11.0...shape-and-flow-landing-page-v1.12.0) (2026-12-03)
+
+
+### Features
+
+* add Gutscheinbedingungen page with footer and linktree links ([#57](https://github.com/schrrobe/shape-and-flow-landing-page/issues/57)) ([8b39f4e](https://github.com/schrrobe/shape-and-flow-landing-page/commit/8b39f4e61920ab6e89889966c165e9a783ef5d58))
+
 ## [1.11.0](https://github.com/schrrobe/shape-and-flow-landing-page/compare/shape-and-flow-landing-page-v1.10.1...shape-and-flow-landing-page-v1.11.0) (2026-08-27)
 
 
