@@ -278,6 +278,11 @@ onScopeDispose(stopGuard)
                 Datenschutz
               </NuxtLink>
             </li>
+            <li>
+              <NuxtLink to="/gutscheinbedingungen" class="hover:text-primary hover:underline">
+                Gutscheinbedingungen
+              </NuxtLink>
+            </li>
             <!-- No year: a copyright year in the markup is wrong from January 1st onwards. -->
             <li>© {{ site.name }}</li>
           </ul>

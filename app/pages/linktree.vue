@@ -50,6 +50,7 @@ const entries = [
   { label: 'Zur Website', icon: 'home', to: '/' },
   { label: 'Der Jeveauxeffect® erklärt', icon: 'sparkle', to: '/jeveauxeffect' },
   { label: 'Preise und Kombitermin', icon: 'price-tag', to: '/preise' },
+  { label: 'Gutscheinbedingungen', icon: 'gift', to: '/gutscheinbedingungen' },
   /*
    * Our own review helper and no longer bewertungshelfer.com: its building blocks fit any business
    * and therefore this one only roughly. /bewertung names the treatments and the studio.
