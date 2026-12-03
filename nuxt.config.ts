@@ -331,6 +331,7 @@ export default defineNuxtConfig({
         links: [
           { title: 'Impressum', href: '/impressum' },
           { title: 'Datenschutzerklärung', href: '/datenschutz' },
+          { title: 'Gutscheinbedingungen', href: '/gutscheinbedingungen' },
         ],
       },
     ],
