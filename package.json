@@ -21,7 +21,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/fonts": "^0.14.0",
+    "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/seo": "^5.3.14",
     "nodemailer": "^9.0.5",
