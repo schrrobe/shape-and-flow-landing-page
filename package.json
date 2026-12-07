@@ -23,7 +23,7 @@
   "dependencies": {
     "@nuxt/fonts": "^0.14.0",
     "@nuxt/image": "^2.2.1",
-    "@nuxtjs/seo": "^5.3.14",
+    "@nuxtjs/seo": "^6.1.0",
     "nodemailer": "^9.0.5",
     "nuxt": "^4.6.4",
     "nuxt-llms": "^0.3.1",
