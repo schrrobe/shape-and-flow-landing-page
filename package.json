@@ -57,7 +57,7 @@
     "tailwindcss": "^4.3.3",
     "turndown": "^7.2.5",
     "typescript": "^6.0.3",
-    "vitest": "4.1.11",
+    "vitest": "5.1.2",
     "vue-tsc": "^3.3.14"
   }
 }
